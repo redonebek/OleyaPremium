@@ -21,7 +21,7 @@ const Experience: React.FC = () => {
               <img 
                 src="https://images.unsplash.com/photo-1621255552309-8096236306c4?q=80&w=1000&auto=format&fit=crop" 
                 alt="Pain de campagne et bol d'huile d'olive" 
-                className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                className="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105"
               />
               <div className="absolute bottom-6 left-6 z-20">
                 <span className="bg-oleya-gold text-white text-xs font-bold px-3 py-1 uppercase tracking-widest">Rituel</span>
@@ -38,7 +38,7 @@ const Experience: React.FC = () => {
               <img 
                 src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1470&auto=format&fit=crop" 
                 alt="Salade" 
-                className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                className="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105"
               />
               <div className="absolute bottom-6 left-6 z-20">
                 <span className="bg-oleya-gold text-white text-xs font-bold px-3 py-1 uppercase tracking-widest">Frais</span>
@@ -55,7 +55,7 @@ const Experience: React.FC = () => {
               <img 
                 src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?q=80&w=1000&auto=format&fit=crop" 
                 alt="Poisson grillé servi avec citron" 
-                className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+                className="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105"
               />
               <div className="absolute bottom-6 left-6 z-20">
                 <span className="bg-oleya-gold text-white text-xs font-bold px-3 py-1 uppercase tracking-widest">Chaud</span>

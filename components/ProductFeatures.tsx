@@ -27,11 +27,17 @@ const ProductFeatures: React.FC = () => {
 
   return (
     <section id="savoir-faire" className="py-24 bg-oleya-olive text-oleya-cream relative overflow-hidden">
-      {/* CSS Generated Pattern for reliability */}
-      <div className="absolute inset-0 opacity-10" style={{ 
-        backgroundImage: 'radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.3) 1px, transparent 0)', 
-        backgroundSize: '24px 24px' 
-      }}></div>
+      
+      {/* Background Image with Overlay */}
+      <div className="absolute inset-0 z-0">
+         <img 
+          src="https://images.unsplash.com/photo-1541427468627-a89a96e5ca1d?q=80&w=2070&auto=format&fit=crop" 
+          alt="Feuillage d'olivier texture" 
+          className="w-full h-full object-cover opacity-20"
+        />
+        {/* Gradient Overlay for readability and brand color tint */}
+        <div className="absolute inset-0 bg-gradient-to-b from-oleya-olive/95 via-oleya-olive/80 to-oleya-dark/90 mix-blend-multiply"></div>
+      </div>
       
       <div className="container mx-auto px-6 relative z-10">
         <div className="text-center mb-20 animate-on-scroll opacity-0">
@@ -43,7 +49,7 @@ const ProductFeatures: React.FC = () => {
           {features.map((feature, index) => (
             <div 
               key={index} 
-              className="flex flex-col items-center text-center p-6 border border-white/10 hover:border-oleya-gold/50 hover:bg-white/5 transition-all duration-300 animate-on-scroll opacity-0"
+              className="flex flex-col items-center text-center p-6 border border-white/10 hover:border-oleya-gold/50 hover:bg-white/5 transition-all duration-300 animate-on-scroll opacity-0 backdrop-blur-sm rounded-sm"
               style={{ transitionDelay: `${index * 150}ms` }}
             >
               <div className="mb-6 p-4 rounded-full bg-oleya-cream/10 text-oleya-gold">
