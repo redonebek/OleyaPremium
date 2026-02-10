@@ -10,8 +10,8 @@ const Storytelling: React.FC = () => {
           <div className="w-full lg:w-1/2 relative animate-on-scroll opacity-0 transition-opacity duration-1000">
             <div className="relative z-10">
                <img 
-                src="https://images.unsplash.com/photo-1508341591423-4347099e1f19?q=80&w=1470&auto=format&fit=crop" 
-                alt="Olivier centenaire en Provence" 
+                src="https://images.unsplash.com/photo-1565551829395-97e373801e05?q=80&w=1000&auto=format&fit=crop" 
+                alt="Tronc d'olivier millénaire" 
                 className="w-full h-[500px] object-cover shadow-2xl" 
                 style={{ borderRadius: '2px' }}
               />
@@ -19,8 +19,8 @@ const Storytelling: React.FC = () => {
             {/* Decorative Offset Image */}
             <div className="absolute -bottom-10 -right-10 w-2/3 h-2/3 z-20 hidden md:block">
               <img 
-                src="https://images.unsplash.com/photo-1474979266404-7cadd259d366?q=80&w=1540&auto=format&fit=crop" 
-                alt="Détail olives sur branche" 
+                src="https://images.unsplash.com/photo-1474979266404-74fc27e0126a?q=80&w=1000&auto=format&fit=crop" 
+                alt="Bouteille d'huile d'olive et lumière dorée" 
                 className="w-full h-full object-cover shadow-2xl border-8 border-oleya-cream"
               />
             </div>

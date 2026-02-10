@@ -19,8 +19,8 @@ const Experience: React.FC = () => {
             <div className="relative overflow-hidden h-96 mb-6">
               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors z-10"></div>
               <img 
-                src="https://images.unsplash.com/photo-1579631542720-3a87824fff86?q=80&w=1470&auto=format&fit=crop" 
-                alt="Pain et Huile" 
+                src="https://images.unsplash.com/photo-1621255552309-8096236306c4?q=80&w=1000&auto=format&fit=crop" 
+                alt="Pain de campagne et bol d'huile d'olive" 
                 className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute bottom-6 left-6 z-20">
@@ -53,8 +53,8 @@ const Experience: React.FC = () => {
             <div className="relative overflow-hidden h-96 mb-6">
               <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors z-10"></div>
               <img 
-                src="https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?q=80&w=1470&auto=format&fit=crop" 
-                alt="Poisson grillé" 
+                src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?q=80&w=1000&auto=format&fit=crop" 
+                alt="Poisson grillé servi avec citron" 
                 className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute bottom-6 left-6 z-20">
