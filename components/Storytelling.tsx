@@ -10,18 +10,20 @@ const Storytelling: React.FC = () => {
           <div className="w-full lg:w-1/2 relative animate-on-scroll opacity-0 transition-opacity duration-1000">
             <div className="relative z-10">
                <img 
-                src="https://images.unsplash.com/photo-1565551829395-97e373801e05?q=80&w=1000&auto=format&fit=crop" 
+                src="https://images.unsplash.com/photo-1507692813583-05b6301297d3?q=80&w=1000&auto=format&fit=crop" 
                 alt="Tronc d'olivier millénaire" 
                 className="w-full h-[500px] object-cover shadow-2xl" 
                 style={{ borderRadius: '2px' }}
+                referrerPolicy="no-referrer"
               />
             </div>
             {/* Decorative Offset Image */}
             <div className="absolute -bottom-10 -right-10 w-2/3 h-2/3 z-20 hidden md:block">
               <img 
-                src="https://images.unsplash.com/photo-1474979266404-74fc27e0126a?q=80&w=1000&auto=format&fit=crop" 
+                src="https://images.unsplash.com/photo-1620917670397-a333b79d88c4?q=80&w=1000&auto=format&fit=crop" 
                 alt="Bouteille d'huile d'olive et lumière dorée" 
                 className="w-full h-full object-cover shadow-2xl border-8 border-oleya-cream"
+                referrerPolicy="no-referrer"
               />
             </div>
              {/* Decorative Element */}

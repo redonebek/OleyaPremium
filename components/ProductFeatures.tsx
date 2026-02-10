@@ -31,9 +31,10 @@ const ProductFeatures: React.FC = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
          <img 
-          src="https://images.unsplash.com/photo-1541427468627-a89a96e5ca1d?q=80&w=2070&auto=format&fit=crop" 
+          src="https://images.unsplash.com/photo-1596131461971-125c16027a44?q=80&w=2000&auto=format&fit=crop" 
           alt="Feuillage d'olivier texture" 
           className="w-full h-full object-cover opacity-20"
+          referrerPolicy="no-referrer"
         />
         {/* Gradient Overlay for readability and brand color tint */}
         <div className="absolute inset-0 bg-gradient-to-b from-oleya-olive/95 via-oleya-olive/80 to-oleya-dark/90 mix-blend-multiply"></div>

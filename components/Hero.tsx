@@ -7,9 +7,10 @@ const Hero: React.FC = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://images.unsplash.com/photo-1508264165352-258db2ebd59b?q=80&w=2070&auto=format&fit=crop" 
-          alt="Champ d'oliviers en Provence au soleil couchant" 
+          src="https://images.unsplash.com/photo-1541447271487-09612b3f49f7?q=80&w=2070&auto=format&fit=crop" 
+          alt="Paysage méditerranéen avec oliviers" 
           className="w-full h-full object-cover"
+          referrerPolicy="no-referrer"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/50"></div>
       </div>
